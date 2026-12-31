@@ -19,9 +19,11 @@ A line of text splits in half to reveal a second message between the two parts.
 - `rememberInfiniteTransition` moves the halves apart and back.
 - `AnimatedVisibility` shows the message while the gap is open.
 
-## Use it
+## Run it
 
-The Gradle wrapper and version catalog aren't in this repository, so it doesn't build as cloned. Copy the composables from [`MainActivity.kt`](app/src/main/java/com/ardakazanci/textsplitandrevealanimation/MainActivity.kt) into a Compose project instead.
+Clone the repository, open it in Android Studio and run the `app` configuration on a device or emulator with Android 7.0 (API 24) or later. To build from the terminal, use `./gradlew assembleDebug`.
+
+To use the code in your own project, start from [`MainActivity.kt`](app/src/main/java/com/ardakazanci/textsplitandrevealanimation/MainActivity.kt).
 
 ## License
 
